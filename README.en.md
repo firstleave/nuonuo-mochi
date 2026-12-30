@@ -116,6 +116,9 @@ The pet only performs when audio is actually reaching the output device. Make su
 **How do I quit?**
 Right-click the tray icon → Quit.
 
+**Is the download a virus? Why did my antivirus flag it?**
+The executable is unsigned, so some antivirus products flag "unsigned + brand new file" heuristically rather than because of a specific behaviour. Verify the ZIP against the SHA-256 on the release page (a match means it is the original package), or run it through VirusTotal yourself. If you want to be extra careful, try it in a VM first.
+
 **How do I change the pet?**
 Open the workshop from the right-click menu, download one from the pet store, or simply double-click a `.pet` file.
 
