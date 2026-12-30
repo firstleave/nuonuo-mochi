@@ -2,6 +2,8 @@
 
 一张立绘进，一只会走路、会做动作、会放特效的桌宠出。按页签从左到右做，每页做完先保存。
 
+[English version →](tutorial-2d.en.md)
+
 > **入口**：右键桌宠 → 环形菜单 → 2D 工坊（窗口标题「宠物工坊」）
 
 [← 返回下载页](../README.md) · 官网教程：https://pet.stormyz.cn/tutorials/2d
