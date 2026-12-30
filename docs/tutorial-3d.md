@@ -2,6 +2,8 @@
 
 导入带骨骼的模型，先让它在桌面站稳，再配动作、编排、挂特效。
 
+[English version →](tutorial-3d.en.md)
+
 > **入口**：右键桌宠 → 环形菜单 → 3D 工坊（窗口标题「3D 宠物工坊」）
 
 [← 返回下载页](../README.md) · 官网教程：https://pet.stormyz.cn/tutorials/3d
