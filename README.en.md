@@ -60,14 +60,14 @@ A two-minute demo (desktop company, typing, music performance, file feeding, liv
 
 A pet is something you can make yourself — one drawing, or a rigged 3D model, plus a stage.
 
-> The tutorials are currently written in Chinese with English control names where they matter; screenshots show the real UI.
+> Tutorials are available in both Chinese and English; each page links to the other language.
 
 | Tutorial | What it covers |
 | --- | --- |
-| **[2D Workshop guide](docs/tutorial-2d.md)** | Import a drawing, place the 16 anchors, keyframe actions, particles and sounds, event triggers, dance binding, clip sequencing — all seven tabs |
-| **[3D Workshop guide](docs/tutorial-3d.md)** | Import a rigged FBX / GLB, align the model, animation clips, bone transform fixes, chat-keyword binding, bone mapping, action sequencing, effect anchors |
-| **[Stage Workshop guide](docs/tutorial-stage.md)** | Base stage, audience and screens, smoke, lights, props, fireworks, falling petals and bubbles, beams and ripples, spectrum — nine tabs |
-| **[Live integration guide](docs/tutorial-live.md)** | Install and pair the browser helper, what each of the nine live platforms can read, binding chat keywords to actions, troubleshooting and privacy |
+| **[2D Workshop guide](docs/tutorial-2d.en.md)** | Import a drawing, place the 16 anchors, keyframe actions, particles and sounds, event triggers, dance binding, clip sequencing — all seven tabs |
+| **[3D Workshop guide](docs/tutorial-3d.en.md)** | Import a rigged FBX / GLB, align the model, animation clips, bone transform fixes, chat-keyword binding, bone mapping, action sequencing, effect anchors |
+| **[Stage Workshop guide](docs/tutorial-stage.en.md)** | Base stage, audience and screens, smoke, lights, props, fireworks, falling petals and bubbles, beams and ripples, spectrum — nine tabs |
+| **[Live integration guide](docs/tutorial-live.en.md)** | Install and pair the browser helper, what each of the nine live platforms can read, binding chat keywords to actions, troubleshooting and privacy |
 
 | <img src="images/workshop-2d.png" width="300"> | <img src="images/workshop-3d.png" width="300"> | <img src="images/workshop-stage.png" width="300"> |
 | --- | --- | --- |
