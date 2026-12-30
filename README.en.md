@@ -35,7 +35,35 @@ When music starts playing, it climbs onto a desktop stage and plays the drums, w
 2. Extract it into any folder (avoid system folders)
 3. Double-click `Nuonuo Mochi.exe` — no installation needed
 
-If SmartScreen shows a warning on first launch, choose **More info → Run anyway**.
+## First run: Windows shows “Windows protected your PC”
+
+This build is **not code-signed**, so Windows blocks it once: the dialog says “Windows protected your PC” and the publisher shows as “Unknown publisher”. It means “this app has no trusted publisher signature”, not “a virus was found”.
+
+Three clicks to allow it:
+
+1. Click “More info”
+2. Click “Run anyway”
+3. Later launches start without the prompt (Windows remembers the choice on this machine)
+
+**Check that the file is intact**
+
+Compare the SHA-256 from the release page with the ZIP you downloaded:
+
+```powershell
+Get-FileHash .\Nuonuo-Mochi-0.4.49-windows-x64.zip -Algorithm SHA256
+```
+
+If the hashes match exactly, it is the original package. The same hash is printed on the download page (https://pet.stormyz.cn/downloads).
+
+**What is inside the ZIP**
+
+Just two files: `Nuonuo Mochi.exe` and `nuonuo-mochi-release.json`. No installer, no registry writes, no service, no admin rights — unzip to run, delete the folder to uninstall.
+
+**Still blocked**
+
+- Right-click the ZIP → Properties → check “Unblock” before unzipping, to clear the “downloaded from the internet” mark.
+- On company machines with group policy (“only signed apps may run”), IT has to allow it; the client cannot bypass that.
+- The only way to remove the prompt entirely is a paid Windows code-signing certificate; a future release may add it.
 To update, extract the new version over the old folder; your settings are kept.
 
 ## What it does
