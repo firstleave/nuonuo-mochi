@@ -1,51 +1,93 @@
-# 糯糯团子 · 桌面有只小宠物
+<p align="center">
+  <img src="images/hero.webp" width="560" alt="宠物站在彩虹频谱和环形灯光构成的桌面舞台上打鼓">
+</p>
 
-**Nuonuo Mochi · A little pet on your desktop**
+<h1 align="center">糯糯团子 · 桌面有只小宠物</h1>
+<p align="center"><strong>Nuonuo Mochi · A little pet on your desktop</strong></p>
 
-一只住在你 Windows 桌面上、会听歌打鼓的小宠物。
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4" alt="Windows">
+  <img src="https://img.shields.io/badge/version-0.4.48-blue" alt="version">
+  <img src="https://img.shields.io/badge/free%20trial-yes-brightgreen" alt="free trial">
+</p>
 
-![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4)
-![Version](https://img.shields.io/badge/version-0.4.48-blue)
+<p align="center">
+  <a href="https://github.com/firstleave/nuonuo-mochi/releases/latest"><strong>⬇ 下载最新版本（Windows x64）</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://pet.stormyz.cn">官网</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/firstleave/nuonuo-mochi/releases">全部版本</a>
+</p>
 
-## 下载
+---
 
-**[⬇ 下载最新版本（Windows x64）](https://github.com/firstleave/nuonuo-mochi/releases/latest)**
+它住在你的 Windows 桌面上：扒着窗口边缘偷看鼠标，跟着你敲键盘，闲下来就趴着睡。
+播放音乐的时候，它会站上桌面舞台打架子鼓，灯光和频谱跟着节奏走。
 
-- 官网：https://pet.stormyz.cn
-- 全部版本：https://github.com/firstleave/nuonuo-mochi/releases
+<p align="center">
+  <img src="images/pet-nuonuo.png" width="200" alt="糯糯团子">
+</p>
 
-安装方式：下载 `Nuonuo Mochi-x.x.xx-windows-x64.zip`，解压到任意目录，双击 `Nuonuo Mochi.exe` 即可运行，无需安装。
+## 下载与安装
 
-## 它能做什么
+1. 打开 [Releases](https://github.com/firstleave/nuonuo-mochi/releases/latest)，下载 `Nuonuo-Mochi-0.4.48-windows-x64.zip`（约 57.5 MB）
+2. 解压到任意目录（建议不要放在系统目录里）
+3. 双击 `Nuonuo Mochi.exe` 运行，不需要安装
 
-- **桌面陪伴**：2D / 3D 宠物常驻桌面，可拖动、可互动
-- **音乐律动**：检测到音乐时，宠物会登台打架子鼓，舞台灯光随节奏变化
-- **日常互动**：喂食、抚摸、睡眠，都有对应的动作和声音
-- **直播互动**：支持弹幕和礼物触发的动作反馈
-- **宠物工坊**：可以从工坊下载、切换不同的宠物形象
-- **`.pet` 文件关联**：双击 `.pet` 宠物包即可导入，已运行时会自动交给现有实例打开
-- **单实例**：同时只运行一个进程，重复启动会唤醒已在运行的窗口
+首次运行如果弹出 SmartScreen 提示，点「更多信息 → 仍要运行」即可。
+后续版本直接解压覆盖旧目录，设置会保留。
+
+## 它会做什么
+
+| | |
+|---|---|
+| <img src="images/feature-edge.webp" width="380"> | **桌面陪伴**<br>窗口边露头、拖动与睡觉。它会在桌面游走，眼睛跟随鼠标，闲置时休息。拖动换个位置，或者从右键菜单选「钉住」，把它留在工作区旁。 |
+| <img src="images/feature-typing.webp" width="380"> | **跟打与乐器**<br>你敲键盘，它也动手。宠物跟随键鼠操作做动作，键盘声音可以调整或关闭；想弹曲子时可以用星键钢琴，载入曲谱或导入自己的 MIDI。 |
+| <img src="images/feature-concert.webp" width="380"> | **音乐演出**<br>一放音乐，它就登台。可选桌面小舞台或全屏演出，射灯、节拍光环、频谱会随音乐变化，也可以换上自己布置的舞台。 |
+| <img src="images/feature-weather.webp" width="380"> | **天气与桌面特效**<br>给桌面加点天气：雨、云、风都能显示，也可以在右键「特效」里挑视觉效果。 |
+| <img src="images/feature-feeding.webp" width="380"> | **文件投喂**<br>把文件拖到宠物嘴边，看它张嘴、咀嚼、吞咽 —— 文件会被送进系统回收站，顺手清理不需要的东西。 |
+| <img src="images/feature-live.webp" width="380"> | **直播互动**<br>观众发弹幕，它来表演。连接直播桥接后，关注、礼物和弹幕都能触发动作，还能在工坊里把关键词和指定动作绑在一起。 |
+| <img src="images/feature-face.webp" width="380"> | **摄像头面追**<br>眨眼、张嘴、转头，宠物跟着你做。2D / 3D 宠物都支持，可选实体摄像头或 OBS 虚拟摄像头，灵敏度可调。视频画面只在本机处理。 |
+| <img src="images/feature-game.webp" width="380"> | **出气筒**<br>右键选择「出气筒」进入桌面解压小游戏，换道具看宠物的夸张表情和逃跑动作。 |
+| <img src="images/feature-tools.webp" width="380"> | **桌面工具**<br>陪伴之外也能提醒你休息：记事本、闹钟、喝水打卡、久坐提醒、定时关机。 |
+
+## 自己造一只宠物
+
+- **2D 工坊**：从贴图和锚点开始，逐步做出关键帧动作、粒子特效和互动事件
+- **3D 工坊**：导入模型、匹配骨骼，把动画绑到桌面动作或弹幕关键词
+- **舞台工坊**：摆下射灯、布置道具，再把灯光和频谱接上音乐
+
+做好的宠物可以打包成 `.pet` 文件，双击就能导入到客户端 —— 程序会自动把它装进当前运行的实例里。
+
+详细的分步教程在官网：https://pet.stormyz.cn/tutorials/2d
 
 ## 系统要求
 
 - Windows 10 / 11，64 位
-- 首次运行如遇 SmartScreen 提示，选择「更多信息 → 仍要运行」
+- 需要系统有正常的音频输出（音乐演出依赖系统实际播放的声音）
 
 ## 常见问题
 
-**音乐识别不到？**
-宠物只在系统实际播放音频时才会进入演出状态，请确认当前有声卡输出，且音量不是静音状态。
+**为什么放音乐它没反应？**
+宠物只在实际有声音输出时进入演出状态。确认没有静音、输出设备正常，并且音乐确实通过系统声卡在播放。
 
-**如何退出？**
+**怎么退出？**
 右键托盘图标 → 退出。
 
-**更新**：新版本会保留你的设置。重新解压覆盖后运行即可。
+**怎么换宠物？**
+右键菜单进入工坊，或者从宠物商店下载；也可以直接双击 `.pet` 文件导入。
+
+**同时开两个会怎样？**
+程序是单实例的，第二次启动会把已经开着的窗口唤到前面，不会再开一个进程。
+
+**设置存在哪？**
+`%APPDATA%\Godot\app_userdata\DesktopPet`，卸载时删掉这个目录即可彻底清除。
 
 ## 关于本仓库
 
-本仓库仅用于发布安装包和说明文档，不包含程序源码。
-Release 附件为官方构建的 Windows 客户端，请优先从本页或官网下载。
+本仓库只放下载说明和演示图，**不包含程序源码**。
+Release 附件是官方构建的 Windows 客户端，请优先从这里或官网下载，其他来源的安装包无法保证未被改动。
 
 ---
 
-官网 · https://pet.stormyz.cn
+官网：https://pet.stormyz.cn
