@@ -54,7 +54,7 @@ To update, extract the new version over the old folder; your settings are kept.
 
 ## Demo
 
-A two-minute demo (desktop company, typing, music performance, file feeding, live interaction) is on the website homepage: https://pet.stormyz.cn
+An 84-second demo (desktop company, typing, music performance, file feeding, live interaction) is on the website homepage: https://pet.stormyz.cn
 
 ## Tutorials: build your own pet
 
