@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4" alt="Windows">
-  <img src="https://img.shields.io/badge/version-0.4.48-blue" alt="version">
+  <img src="https://img.shields.io/badge/version-0.4.49-blue" alt="version">
   <img src="https://img.shields.io/badge/free%20trial-yes-brightgreen" alt="free trial">
 </p>
 
@@ -32,7 +32,7 @@
 
 ## 下载与安装
 
-1. 打开 [Releases](https://github.com/firstleave/nuonuo-mochi/releases/latest)，下载 `Nuonuo-Mochi-0.4.48-windows-x64.zip`（约 57.5 MB）
+1. 打开 [Releases](https://github.com/firstleave/nuonuo-mochi/releases/latest)，下载 `Nuonuo-Mochi-0.4.49-windows-x64.zip`（约 57.5 MB）
 2. 解压到任意目录（建议不要放在系统目录里）
 3. 双击 `Nuonuo Mochi.exe` 运行，不需要安装
 
