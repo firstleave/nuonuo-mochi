@@ -2,6 +2,8 @@
 
 给宠物配一个演出舞台：灯光、烟雾、道具、礼花、频谱、投屏，九个页签从底子搭到效果。
 
+[English version →](tutorial-stage.en.md)
+
 > **入口**：右键桌宠 → 环形菜单 → 舞台工坊（窗口标题「舞台工坊」）
 
 [← 返回下载页](../README.md) · 官网教程：https://pet.stormyz.cn/tutorials/stage
