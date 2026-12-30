@@ -5,6 +5,8 @@
 <h1 align="center">糯糯团子 · 桌面有只小宠物</h1>
 <p align="center"><strong>Nuonuo Mochi · A little pet on your desktop</strong></p>
 
+<p align="center"><a href="README.en.md">English</a> · <strong>中文</strong></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4" alt="Windows">
   <img src="https://img.shields.io/badge/version-0.4.48-blue" alt="version">
@@ -64,6 +66,7 @@
 | **[2D 工坊使用指南](docs/tutorial-2d.md)** | 立绘导入、16 个锚点、关键帧动作、粒子特效、事件触发、舞蹈绑定、片段编排，七个页签一路做完 |
 | **[3D 工坊使用指南](docs/tutorial-3d.md)** | 导入带骨骼的 FBX / GLB、模型调正、动画片段、骨骼变换校正、弹幕绑定、骨骼映射、动作编排、特效挂点 |
 | **[舞台工坊使用指南](docs/tutorial-stage.md)** | 舞台底子、观众与投屏、烟雾、灯光、道具、烟花、飘落与泡泡、光束与水波、频谱，九个页签逐个调 |
+| **[直播联动使用指南](docs/tutorial-live.md)** | 浏览器辅助插件安装配对、九个直播平台各能读到什么、弹幕关键词绑动作、排查顺序与隐私边界 |
 
 | <img src="images/workshop-2d.png" width="300"> | <img src="images/workshop-3d.png" width="300"> | <img src="images/workshop-stage.png" width="300"> |
 | --- | --- | --- |
