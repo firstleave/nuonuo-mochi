@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4" alt="Windows">
-  <img src="https://img.shields.io/badge/version-0.4.48-blue" alt="version">
+  <img src="https://img.shields.io/badge/version-0.4.49-blue" alt="version">
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ When music starts playing, it climbs onto a desktop stage and plays the drums, w
 
 ## Download and install
 
-1. Open [Releases](https://github.com/firstleave/nuonuo-mochi/releases/latest) and download `Nuonuo-Mochi-0.4.48-windows-x64.zip` (about 57.5 MB)
+1. Open [Releases](https://github.com/firstleave/nuonuo-mochi/releases/latest) and download `Nuonuo-Mochi-0.4.49-windows-x64.zip` (about 57.5 MB)
 2. Extract it into any folder (avoid system folders)
 3. Double-click `Nuonuo Mochi.exe` — no installation needed
 
