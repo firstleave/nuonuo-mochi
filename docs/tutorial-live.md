@@ -4,6 +4,8 @@
 
 > **入口**：右键桌宠 → 快捷设置 → 直播联动（每次启动默认关闭，需手动开启）
 
+[English version →](tutorial-live.en.md)
+
 [← 返回下载页](../README.md) · 官网页面：https://pet.stormyz.cn/live-guide
 
 ## 开始前要知道的
